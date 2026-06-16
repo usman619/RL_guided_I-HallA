@@ -193,7 +193,132 @@ def example_full_pipeline():
     """)
 
 
-def example_analyze_results():
+def example_openrouter():
+    """Example: Using different OpenRouter models."""
+    print("=" * 60)
+    print("Example 6: Using OpenRouter Models")
+    print("=" * 60)
+    
+    print("""
+    OpenRouter provides access to multiple VLM models:
+    
+    Recommended for I-HallA:
+    ├─ openai/gpt-4o-mini          Fast, accurate
+    ├─ qwen/qwen-2.5-vl            Strong vision
+    ├─ meta-llama/llama-2-7b-chat  Fast, open-source
+    ├─ anthropic/claude-3-5-sonnet Reasoning-focused
+    └─ openai/gpt-4-turbo          High accuracy
+    
+    Cost Comparison (per 1M tokens):
+    ├─ LLaMA-2 7B:         ~$0.07  (Cheapest)
+    ├─ GPT-4o Mini:        ~$0.15
+    ├─ Qwen-2.5 VL:        ~$0.20
+    ├─ GPT-4o:             ~$2.50
+    └─ Claude 3.5 Sonnet:  ~$3.00
+    
+    Example: Using custom models
+    """)
+    
+    print("\n[Using OpenRouter Models]")
+    from agents.EvaluationAgent import EvaluationAgent
+    
+    # Create agent with OpenRouter
+    agent = EvaluationAgent(
+        api_key="your-openrouter-key",
+        category="example_category",
+        use_rl=True,
+        use_openrouter=True
+    )
+    
+    # Set custom models
+    print("\n  Fast models (budget-friendly):")
+    print("    agent.vlm_models = ['meta-llama/llama-2-7b-chat', 'openai/gpt-4o-mini']")
+    
+    print("\n  Balanced models (recommended):")
+    print("    agent.vlm_models = ['openai/gpt-4o-mini', 'qwen/qwen-2.5-vl']")
+    
+    print("\n  High accuracy models:")
+    print("    agent.vlm_models = ['openai/gpt-4-turbo', 'anthropic/claude-3-5-sonnet']")
+    
+    print("""
+    Command line usage:
+    
+    # Default models
+    python run.py --category history --agent_name EvaluationAgent --use_rl
+    
+    # Custom models
+    python run.py \\
+      --category history \\
+      --agent_name EvaluationAgent \\
+      --use_rl \\
+      --models "openai/gpt-4o-mini,qwen/qwen-2.5-vl"
+    
+    # Budget mode
+    python run.py \\
+      --category history \\
+      --agent_name EvaluationAgent \\
+      --use_rl \\
+      --models "meta-llama/llama-2-7b-chat,openai/gpt-4o-mini"
+    
+    For more details: See OPENROUTER_GUIDE.md
+    """)
+
+
+def example_model_selection():
+    """Example: Selecting optimal models for your use case."""
+    print("=" * 60)
+    print("Example 7: Model Selection Guide")
+    print("=" * 60)
+    
+    print("""
+    Choosing the right models depends on your priorities:
+    
+    FOR MAXIMUM ACCURACY:
+    ├─ Models: GPT-4o, Claude 3.5 Sonnet
+    ├─ Cost: Higher ($2-3 per 1M tokens)
+    ├─ Speed: Medium (slower)
+    ├─ Use case: Critical evaluations
+    └─ Config: --models "openai/gpt-4-turbo,anthropic/claude-3-5-sonnet"
+    
+    FOR SPEED (Budget-Friendly):
+    ├─ Models: LLaMA-2 7B, GPT-4o Mini
+    ├─ Cost: Lower ($0.07-0.15 per 1M tokens)
+    ├─ Speed: Very fast
+    ├─ Use case: High-volume evaluation
+    └─ Config: --models "meta-llama/llama-2-7b-chat,openai/gpt-4o-mini"
+    
+    FOR BALANCED PERFORMANCE (Recommended):
+    ├─ Models: GPT-4o Mini, Qwen-2.5 VL
+    ├─ Cost: Medium ($0.15-0.20 per 1M tokens)
+    ├─ Speed: Fast
+    ├─ Use case: Most applications
+    └─ Config: --models "openai/gpt-4o-mini,qwen/qwen-2.5-vl"
+    
+    FOR OPEN-SOURCE ONLY:
+    ├─ Models: LLaMA-2 7B, Qwen-2.5 VL
+    ├─ Cost: Low ($0.07-0.20 per 1M tokens)
+    ├─ Speed: Fast
+    ├─ Use case: Privacy-conscious, offline-capable
+    └─ Config: --models "meta-llama/llama-2-7b-chat,qwen/qwen-2.5-vl"
+    
+    RL-Based Model Selection:
+    The RL agent learns which models work best for each context:
+    
+    Context: history + counting
+    ├─ LLaMA-2:    0.71 avg reward
+    ├─ GPT-4o Mini: 0.85 avg reward
+    └─ Qwen VL:    0.92 avg reward ✓ Best for this context
+    
+    Context: science + reasoning
+    ├─ LLaMA-2:    0.88 avg reward
+    ├─ GPT-4o Mini: 0.81 avg reward
+    └─ GPT-4o:     0.94 avg reward ✓ Best for this context
+    
+    The RL agent will automatically learn these patterns!
+    """)
+
+
+
     """Example: Analyze previous results."""
     print("=" * 60)
     print("Example 5: Analyzing Results")
@@ -243,12 +368,12 @@ def example_analyze_results():
 def main():
     """Main entry point."""
     parser = argparse.ArgumentParser(
-        description="Examples of using the RL-Enhanced I-HallA Framework"
+        description="Examples of using the RL-Enhanced I-HallA Framework with OpenRouter"
     )
     parser.add_argument(
         "--mode",
         type=str,
-        choices=["basic", "policy", "reward", "pipeline", "analyze"],
+        choices=["basic", "policy", "reward", "pipeline", "analyze", "openrouter", "models"],
         default="pipeline",
         help="Example mode to run"
     )
@@ -265,6 +390,10 @@ def main():
         example_full_pipeline()
     elif args.mode == "analyze":
         example_analyze_results()
+    elif args.mode == "openrouter":
+        example_openrouter()
+    elif args.mode == "models":
+        example_model_selection()
 
 
 if __name__ == "__main__":

@@ -4,5 +4,4 @@ Pillow
 transformers>=4.45.1
 matplotlib
 openpyxl
-openai>=1.0.0
 python-dotenv

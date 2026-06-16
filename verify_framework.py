@@ -147,8 +147,27 @@ def verify_framework():
     print("\n[Checking Configuration]")
     if os.path.exists(".env"):
         print("  ✓ .env file found")
+        try:
+            from dotenv import load_dotenv
+            load_dotenv()
+            api_key = os.getenv("OPENROUTER_API_KEY")
+            if api_key:
+                print("  ✓ OPENROUTER_API_KEY configured")
+            else:
+                print("  ⚠ OPENROUTER_API_KEY not set in .env")
+        except:
+            pass
     else:
-        print("  ℹ .env file not found (optional, see .env.example)")
+        print("  ℹ .env file not found (required for OpenRouter)")
+        print("    Create .env with: OPENROUTER_API_KEY=sk-or-...")
+    
+    # Check OpenRouter API key in environment
+    import os as os_check
+    if os_check.getenv("OPENROUTER_API_KEY"):
+        print("  ✓ OPENROUTER_API_KEY found in environment")
+    else:
+        print("  ⚠ OPENROUTER_API_KEY not in environment")
+        print("    Set with: export OPENROUTER_API_KEY=sk-or-...")
     
     # Overall status
     results["all_ok"] = results["files_ok"] and results["imports_ok"] and results["modules_ok"]

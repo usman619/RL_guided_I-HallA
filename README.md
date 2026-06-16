@@ -282,30 +282,38 @@ Implement **ε-Greedy Contextual Bandit** that learns best prompt strategies:
 
 ### Quick Start with RL
 
-#### Basic RL Evaluation:
+#### 1. Set OpenRouter API Key
+```bash
+export OPENROUTER_API_KEY=sk-or-...
+```
+
+Or create `.env` file:
+```
+OPENROUTER_API_KEY=sk-or-...
+```
+
+#### 2. Basic RL Evaluation:
 ```bash
 python run.py --category history --agent_name EvaluationAgent --use_rl
 ```
 
-#### Advanced Configuration:
+#### 3. Advanced Configuration:
 ```bash
 python run.py \
   --category history \
   --agent_name EvaluationAgent \
   --use_rl \
   --epsilon 0.15 \
-  --model_version dalle-3 \
-  --image_type normal
+  --models "openai/gpt-4o-mini,qwen/qwen-2.5-vl"
 ```
 
-#### Using Environment Variables:
-Create a `.env` file:
-```
-OPENAI_API_KEY=sk-...
-OPENROUTER_API_KEY=sk-or-...
-RL_ENABLED=true
-RL_EPSILON=0.1
-```
+### Using Different VLM Models
+
+The framework now uses **OpenRouter** for unified VLM access. See [OPENROUTER_GUIDE.md](OPENROUTER_GUIDE.md) for:
+- Available models (GPT-4o, Qwen, LLaMA, Claude, etc.)
+- Cost optimization
+- Model selection guide
+- API configuration
 
 ### Reward Function
 ```

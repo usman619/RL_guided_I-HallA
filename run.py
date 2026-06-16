@@ -1,5 +1,6 @@
 #############################################################
 # Enhanced Framework Runner with RL Support                #
+# Using OpenRouter for multi-VLM access                   #
 # Original code by Hojun Choi (2024-12-18)                #
 # Enhanced with RL components                             #
 #############################################################
@@ -22,9 +23,10 @@ AGENTS = [
     "CoIAgent"
 ]
 
-# Get API keys from environment or constants
-YOUR_API_KEY = os.getenv("OPENAI_API_KEY", "[API Key]")
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", None)
+# Get API keys from environment
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+# Keep for backward compatibility but warn if used
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 
 def import_agent(agent_name):
@@ -39,7 +41,7 @@ def import_agent(agent_name):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Run a specific agent with a given category."
+        description="Run a specific agent with a given category. Uses OpenRouter for VLM access."
     )
     parser.add_argument(
         "--category",
@@ -79,8 +81,21 @@ if __name__ == "__main__":
         choices=["normal", "weird"],
         help="Image type to process (default: normal)"
     )
+    parser.add_argument(
+        "--models",
+        type=str,
+        default="openai/gpt-4o-mini,openai/gpt-4o",
+        help="Comma-separated list of OpenRouter models to use"
+    )
     
     args = parser.parse_args()
+
+    # Verify OpenRouter API key
+    if not OPENROUTER_API_KEY:
+        print("ERROR: OPENROUTER_API_KEY not set in environment or .env file")
+        print("Please set OPENROUTER_API_KEY in .env or environment")
+        import sys
+        sys.exit(1)
 
     agent_class = import_agent(args.agent_name)
 
@@ -88,10 +103,11 @@ if __name__ == "__main__":
         # Special handling for EvaluationAgent with RL
         if args.agent_name == "EvaluationAgent":
             agent_instance = agent_class(
-                api_key=YOUR_API_KEY,
+                api_key=OPENROUTER_API_KEY,
                 category=args.category,
                 use_rl=args.use_rl,
-                openrouter_key=OPENROUTER_API_KEY
+                openrouter_key=OPENROUTER_API_KEY,
+                use_openrouter=True
             )
             
             # Set additional parameters if provided
@@ -100,14 +116,19 @@ if __name__ == "__main__":
             if hasattr(agent_instance, 'image_type'):
                 agent_instance.image_type = args.image_type
                 
+            # Set models
+            if hasattr(agent_instance, 'vlm_models'):
+                agent_instance.vlm_models = [m.strip() for m in args.models.split(',')]
+                
             # Set epsilon if RL is enabled
             if args.use_rl and hasattr(agent_instance, 'prompt_policy'):
                 agent_instance.prompt_policy.epsilon = args.epsilon
         else:
             # Standard agent instantiation
-            agent_instance = agent_class(YOUR_API_KEY, args.category)
+            agent_instance = agent_class(OPENROUTER_API_KEY, args.category)
 
         agent_instance.run()
     else:
         print(f"{args.agent_name} could not be imported or instantiated.")
+
 

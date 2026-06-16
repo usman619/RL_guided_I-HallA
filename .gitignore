@@ -2,7 +2,16 @@ context.txt
 FINAL_REPORT.md
 RL_FRAMEWORK_GUIDE.md
 IMPLEMENTATION_SUMMARY.md
+QUICK_REFERENCE.md
+MIGRATION_GUIDE.md
+OPENROUTER_GUIDE.md
+OPENROUTER_READY.md
+OPENROUTER_UPDATE_SUMMARY.md
+README_RL_METHOD.md
 .env
 
 __pycache__
 agents/__pycache__
+
+data/models
+data/fewshot

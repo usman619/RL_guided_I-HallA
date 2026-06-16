@@ -57,18 +57,19 @@ class EvaluationAgent:
     8. Store History
     """
 
-    def __init__(self, api_key, category=None, use_rl=True, openrouter_key=None):
+    def __init__(self, api_key, category=None, use_rl=True, openrouter_key=None, use_openrouter=True):
         """
         Initialize the Enhanced Evaluation Agent.
         
         Args:
-            api_key: OpenAI API key (for backward compatibility)
+            api_key: API key (OpenRouter key when use_openrouter=True)
             category: Image category
             use_rl: Whether to use RL-based prompt optimization
-            openrouter_key: OpenRouter API key for multi-VLM support
+            openrouter_key: OpenRouter API key
+            use_openrouter: Whether to use OpenRouter (default: True)
         """
-        self.api_key = api_key
-        self.openrouter_key = openrouter_key
+        self.api_key = openrouter_key or api_key
+        self.use_openrouter = use_openrouter
         self.category = category
         self.use_rl = use_rl
         
@@ -80,25 +81,33 @@ class EvaluationAgent:
         # Original attributes
         self.results = []
         self.reward_history = []
-        self.model_version = "dalle-3"
-        self.image_type = "normal"
+        self.model_version = "sd-v1-4" # "dalle-3", "sd-v1-4", "sd-v1-5", "sd-v2-0", "sd-xl"
+        self.image_type = "normal" # normal/weird 
         self.file_image_directory = f"data/models/{self.model_version}/{self.category}/{self.image_type}"
         self.file_qas_directory = f"data/GPT4o_QA_{self.category}_mod_cois.xlsx"
         
-        # Multi-VLM configuration
+        # OpenRouter configuration
+        self.openrouter_api_url = "https://openrouter.ai/api/v1/chat/completions"
+        self.openrouter_site_url = "https://ihalla.com"
+        self.openrouter_app_name = "I-HallA-RL"
+        
+        # Multi-VLM configuration - OpenRouter models
+        # Valid vision-capable models on OpenRouter
         self.vlm_models = [
             "openai/gpt-4o-mini",
-            "meta-llama/llama-2-7b-chat",
+            "openai/gpt-4o"
         ]
         
-        # Initialize OpenAI headers for backward compatibility
+        # Initialize headers for OpenRouter
         self.headers = {
             "Content-Type": "application/json",
-            "Authorization": f"Bearer {api_key}"
+            "Authorization": f"Bearer {self.api_key}",
+            "HTTP-Referer": self.openrouter_site_url,
+            "X-Title": self.openrouter_app_name
         }
         
         self.payload = {
-            "model": "gpt-4o",
+            "model": "openai/gpt-4o-mini",
             "messages": []
         }
         
@@ -114,17 +123,17 @@ class EvaluationAgent:
         image: str,
         question: str,
         choices: str,
-        model: str = "gpt-4o-mini",
+        model: str = "openai/gpt-4o-mini",
         prompt_strategy: str = "prompt_a"
     ) -> Dict:
         """
-        Query a single VLM model with prompt strategy.
+        Query a single VLM model via OpenRouter with prompt strategy.
         
         Args:
             image: Base64 encoded image
             question: Question text
             choices: Formatted choices
-            model: VLM model name
+            model: OpenRouter model name
             prompt_strategy: Prompt strategy to use
             
         Returns:
@@ -159,15 +168,22 @@ class EvaluationAgent:
                         }
                     ]
                 }
-            ]
+            ],
+            "temperature": 0.7,
+            "max_tokens": 500
         }
         
         try:
             response = requests.post(
-                "https://api.openai.com/v1/chat/completions",
+                self.openrouter_api_url if self.use_openrouter else "https://api.openai.com/v1/chat/completions",
                 headers=self.headers,
                 json=payload
             )
+            
+            if response.status_code != 200:
+                print(ColoredText.color_text(f"API Error: {response.status_code} - {response.text}", ColoredText.RED))
+                return {"description": "", "reasoning": "", "answer": ""}
+            
             content = response.json()['choices'][0]['message']['content']
             return self._parse_grounded_response(content)
         except Exception as e:

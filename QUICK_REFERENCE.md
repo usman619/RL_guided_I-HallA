@@ -1,18 +1,24 @@
-# Quick Reference Guide - RL-Enhanced I-HallA
+# Quick Reference Guide - RL-Enhanced I-HallA with OpenRouter
 
 ## 🚀 Quick Start (2 minutes)
 
-### 1. Verify Installation
+### 1. Get OpenRouter API Key
+```bash
+# Visit https://openrouter.ai, create account, get key
+export OPENROUTER_API_KEY=sk-or-...
+```
+
+### 2. Verify Installation
 ```bash
 python verify_framework.py
 ```
 
-### 2. Run RL-Enhanced Evaluation
+### 3. Run RL-Enhanced Evaluation with OpenRouter
 ```bash
 python run.py --category history --agent_name EvaluationAgent --use_rl
 ```
 
-### 3. Analyze Results
+### 4. Analyze Results
 ```bash
 python examples.py --mode analyze
 ```
