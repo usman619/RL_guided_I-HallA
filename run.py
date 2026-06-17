@@ -72,6 +72,7 @@ if __name__ == "__main__":
         "--model_version",
         type=str,
         default="dalle-3",
+        choices=["dalle-3", "sd-v1-4", "sd-v1-5", "sd-v2-0", "sd-xl"],
         help="Model version to use (default: dalle-3)"
     )
     parser.add_argument(
@@ -107,14 +108,10 @@ if __name__ == "__main__":
                 category=args.category,
                 use_rl=args.use_rl,
                 openrouter_key=OPENROUTER_API_KEY,
-                use_openrouter=True
+                use_openrouter=True,
+                model_version=args.model_version,
+                image_type=args.image_type
             )
-            
-            # Set additional parameters if provided
-            if hasattr(agent_instance, 'model_version'):
-                agent_instance.model_version = args.model_version
-            if hasattr(agent_instance, 'image_type'):
-                agent_instance.image_type = args.image_type
                 
             # Set models
             if hasattr(agent_instance, 'vlm_models'):
@@ -130,5 +127,3 @@ if __name__ == "__main__":
         agent_instance.run()
     else:
         print(f"{args.agent_name} could not be imported or instantiated.")
-
-

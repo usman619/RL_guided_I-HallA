@@ -57,7 +57,7 @@ class EvaluationAgent:
     8. Store History
     """
 
-    def __init__(self, api_key, category=None, use_rl=True, openrouter_key=None, use_openrouter=True):
+    def __init__(self, api_key, category=None, use_rl=True, openrouter_key=None, use_openrouter=True, model_version="sd-v1-4", image_type="normal"):
         """
         Initialize the Enhanced Evaluation Agent.
         
@@ -67,22 +67,33 @@ class EvaluationAgent:
             use_rl: Whether to use RL-based prompt optimization
             openrouter_key: OpenRouter API key
             use_openrouter: Whether to use OpenRouter (default: True)
+            model_version: Target TTI model to evaluate
+            image_type: Type of image (normal or weird)
         """
         self.api_key = openrouter_key or api_key
         self.use_openrouter = use_openrouter
         self.category = category
         self.use_rl = use_rl
         
-        # Initialize RL components
+        # Define these first so RL components can build the correct isolated memory paths
+        self.model_version = model_version
+        self.image_type = image_type 
+        
+        # Initialize RL components with the dynamic variables
         if use_rl:
-            self.prompt_policy = PromptPolicy(epsilon=0.1)
-            self.reward_manager = RewardManager()
+            self.prompt_policy = PromptPolicy(
+                epsilon=0.1,
+                model_version=self.model_version,
+                image_type=self.image_type
+            )
+            self.reward_manager = RewardManager(
+                model_version=self.model_version,
+                image_type=self.image_type
+            )
         
         # Original attributes
         self.results = []
         self.reward_history = []
-        self.model_version = "sd-v1-4" # "dalle-3", "sd-v1-4", "sd-v1-5", "sd-v2-0", "sd-xl"
-        self.image_type = "normal" # normal/weird 
         self.file_image_directory = f"data/models/{self.model_version}/{self.category}/{self.image_type}"
         self.file_qas_directory = f"data/GPT4o_QA_{self.category}_mod_cois.xlsx"
         
@@ -128,16 +139,6 @@ class EvaluationAgent:
     ) -> Dict:
         """
         Query a single VLM model via OpenRouter with prompt strategy.
-        
-        Args:
-            image: Base64 encoded image
-            question: Question text
-            choices: Formatted choices
-            model: OpenRouter model name
-            prompt_strategy: Prompt strategy to use
-            
-        Returns:
-            Dictionary with description, reasoning, and answer
         """
         prompt_text = self.prompt_policy.get_prompt_text(prompt_strategy) if self.use_rl else ""
         
@@ -199,15 +200,6 @@ class EvaluationAgent:
     ) -> Dict:
         """
         Query multiple VLM models for consensus evaluation.
-        
-        Args:
-            image: Base64 encoded image
-            question: Question text
-            choices: Formatted choices
-            prompt_strategy: Prompt strategy to use
-            
-        Returns:
-            Dictionary with multi-model results and consensus
         """
         results = {
             "models": [],
@@ -230,12 +222,6 @@ class EvaluationAgent:
     def _parse_grounded_response(self, content: str) -> Dict:
         """
         Parse the grounded response with Description/Reasoning/Answer format.
-        
-        Args:
-            content: Response content from VLM
-            
-        Returns:
-            Dictionary with parsed components
         """
         result = {
             "description": "",
@@ -290,20 +276,6 @@ class EvaluationAgent:
     ) -> Dict:
         """
         Evaluate a single sample using the complete RL pipeline.
-        
-        Args:
-            image: Base64 encoded image
-            question: Question text
-            choices: Formatted choices
-            ground_truth: Ground truth answer
-            image_category: Category of image
-            question_category: Category of question
-            previous_reward: Previous reward for context
-            previous_grounding_score: Previous grounding score
-            previous_consensus_score: Previous consensus score
-            
-        Returns:
-            Evaluation results with reward and metrics
         """
         result = {
             "prompt_used": "",
@@ -503,20 +475,26 @@ class EvaluationAgent:
             self._print_policy_summary()
     
     def save_reward_history(self):
-        """Save reward history to JSON."""
-        os.makedirs("memory", exist_ok=True)
-        with open("memory/reward_history.json", 'w') as f:
+        """Save reward history to dynamic JSON structure."""
+        base_dir = f"memory/{self.model_version}/{self.image_type}"
+        os.makedirs(base_dir, exist_ok=True)
+        
+        history_path = f"{base_dir}/reward_history.json"
+        with open(history_path, 'w') as f:
             json.dump(self.reward_history, f, indent=4)
-        print(ColoredText.color_text("Reward history saved", ColoredText.GREEN))
+        print(ColoredText.color_text(f"Reward history saved to {history_path}", ColoredText.GREEN))
     
     def load_reward_history(self):
-        """Load reward history from JSON if it exists."""
-        if os.path.exists("memory/reward_history.json"):
+        """Load reward history from dynamic JSON if it exists."""
+        history_path = f"memory/{self.model_version}/{self.image_type}/reward_history.json"
+        if os.path.exists(history_path):
             try:
-                with open("memory/reward_history.json", 'r') as f:
+                with open(history_path, 'r') as f:
                     self.reward_history = json.load(f)
             except:
                 self.reward_history = []
+        else:
+            self.reward_history = []
     
     def _print_policy_summary(self):
         """Print RL policy summary."""
@@ -526,4 +504,3 @@ class EvaluationAgent:
             print(f"{prompt}: avg_reward={metrics['avg_reward']}, count={metrics['count']}")
         best_prompt = self.prompt_policy.get_best_prompt()
         print(ColoredText.color_text(f"Best prompt: {best_prompt}", ColoredText.GREEN))
-        

@@ -5,6 +5,8 @@
 #############################################################
 
 import re
+import os
+import json
 from typing import Dict, List, Tuple
 
 class RewardManager:
@@ -19,16 +21,40 @@ class RewardManager:
     - Uncertainty Penalty: -0.5 for uncertain statements
     """
     
-    def __init__(self):
+    def __init__(self, model_version="default", image_type="normal"):
+        
+        # 1. Create dynamic directory
+        self.base_dir = f"memory/{model_version}/{image_type}"
+        os.makedirs(self.base_dir, exist_ok=True)
+        
+        # 2. Set dynamic paths
+        self.history_path = os.path.join(self.base_dir, "reward_history.json")
+        
+        # 3. Initialize the keyword lists
         self.uncertainty_keywords = [
             "cannot see", "can't see", "not visible", "not shown",
-            "unclear", "unclear", "uncertain", "blurry", "not clear",
+            "unclear", "uncertain", "blurry", "not clear",
             "hard to see", "difficult to see", "indistinct"
         ]
+        
         self.hallucination_keywords = [
             "cannot see", "can't see", "not visible", "not shown",
             "unclear", "uncertain", "blurry", "not clear"
         ]
+        
+    def save_history_entry(self, entry: dict):
+        """Appends entry to the dynamically mapped history file."""
+        history = []
+        if os.path.exists(self.history_path):
+            try:
+                with open(self.history_path, 'r') as f:
+                    history = json.load(f)
+            except json.JSONDecodeError:
+                pass
+                
+        history.append(entry)
+        with open(self.history_path, 'w') as f:
+            json.dump(history, f, indent=4)
     
     def calculate_reward(
         self,

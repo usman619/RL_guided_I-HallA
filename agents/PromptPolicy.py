@@ -40,20 +40,23 @@ class PromptPolicy:
         "prompt_e": "Carefully examine the image and describe visual details. Explain your reasoning. Then provide the answer."
     }
     
-    def __init__(self, epsilon: float = 0.1, statistics_path: str = "memory/prompt_statistics.json"):
-        """
-        Initialize the Prompt Policy.
-        
-        Args:
-            epsilon: Exploration rate (default 0.1 for 10% exploration)
-            statistics_path: Path to store prompt statistics
-        """
+    def __init__(self, epsilon=0.1, model_version="default", image_type="normal"):
         self.epsilon = epsilon
-        self.statistics_path = statistics_path
-        self.prompt_statistics = defaultdict(list)  # {prompt_name: [rewards]}
-        self.context_statistics = defaultdict(dict)  # {(category_tuple): {prompt: [rewards]}}
+        
+        # 1. Create dynamic directory
+        self.base_dir = f"memory/{model_version}/{image_type}"
+        os.makedirs(self.base_dir, exist_ok=True)
+        
+        # 2. Set dynamic path for statistics
+        self.statistics_path = os.path.join(self.base_dir, "prompt_statistics.json")
+        
+        # 3. Initialize tracking structures
+        self.prompt_statistics = defaultdict(list)
+        self.context_statistics = {}
+        
+        # 4. Load historical stats if they exist
         self.load_statistics()
-    
+
     def choose_prompt(
         self,
         image_category: str = None,
@@ -65,17 +68,6 @@ class PromptPolicy:
     ) -> str:
         """
         Choose a prompt using ε-Greedy strategy.
-        
-        Args:
-            image_category: Category of the image
-            question_category: Category of the question
-            previous_reward: Reward from previous evaluation
-            previous_grounding_score: Previous grounding score
-            previous_consensus_score: Previous consensus score
-            force_exploit: Force exploitation (ignore epsilon)
-            
-        Returns:
-            Selected prompt name (e.g., "prompt_a")
         """
         context_key = (image_category, question_category)
         
@@ -92,12 +84,6 @@ class PromptPolicy:
     def get_prompt_text(self, prompt_name: str) -> str:
         """
         Get the actual prompt text for a given prompt name.
-        
-        Args:
-            prompt_name: Name like "prompt_a"
-            
-        Returns:
-            Prompt text
         """
         return self.PROMPTS.get(prompt_name, self.PROMPTS["prompt_a"])
     
@@ -110,12 +96,6 @@ class PromptPolicy:
     ) -> None:
         """
         Update statistics with a new reward.
-        
-        Args:
-            prompt_name: Name of the prompt used
-            reward: Reward value
-            image_category: Category of the image
-            question_category: Category of the question
         """
         # Global statistics
         self.prompt_statistics[prompt_name].append(reward)
@@ -130,9 +110,6 @@ class PromptPolicy:
     def get_best_prompt(self) -> str:
         """
         Get the currently best-performing prompt based on average reward.
-        
-        Returns:
-            Best prompt name
         """
         if not self.prompt_statistics:
             return random.choice(list(self.PROMPTS.keys()))
@@ -147,9 +124,6 @@ class PromptPolicy:
     def get_prompt_stats(self) -> Dict:
         """
         Get statistics for all prompts.
-        
-        Returns:
-            Dictionary with average rewards and counts
         """
         stats = {}
         for prompt, rewards in self.prompt_statistics.items():
@@ -185,7 +159,10 @@ class PromptPolicy:
             try:
                 with open(self.statistics_path, 'r') as f:
                     stats_dict = json.load(f)
-                    self.prompt_statistics = defaultdict(list, stats_dict.get("prompt_statistics", {}))
+                    # Reconstruct prompt_statistics
+                    if "prompt_statistics" in stats_dict:
+                        for prompt, rewards in stats_dict["prompt_statistics"].items():
+                            self.prompt_statistics[prompt] = rewards
                     
                     # Reconstruct context_statistics
                     context_stats = {}
@@ -203,12 +180,6 @@ class PromptPolicy:
     def _exploit(self, context_key: Tuple = None) -> str:
         """
         Exploitation: select best prompt based on average reward.
-        
-        Args:
-            context_key: Tuple of (image_category, question_category)
-            
-        Returns:
-            Best prompt name
         """
         # Try context-specific statistics first
         if context_key and context_key in self.context_statistics:
@@ -238,9 +209,6 @@ class PromptPolicy:
     def _explore(self) -> str:
         """
         Exploration: select random prompt.
-        
-        Returns:
-            Random prompt name
         """
         return random.choice(list(self.PROMPTS.keys()))
     
@@ -254,16 +222,6 @@ class PromptPolicy:
     ) -> Dict:
         """
         Get the current state for the contextual bandit.
-        
-        Args:
-            image_category: Category of the image
-            question_category: Category of the question
-            previous_reward: Reward from previous evaluation
-            previous_grounding_score: Previous grounding score
-            previous_consensus_score: Previous consensus score
-            
-        Returns:
-            State dictionary
         """
         return {
             "image_category": image_category,

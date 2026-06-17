@@ -1,0 +1,3002 @@
+[
+    {
+        "prompt": "prompt_a",
+        "reward": -0.65,
+        "grounding_score": 0.6,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.45,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.3,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.55,
+        "grounding_score": 0.6,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.55,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.65,
+        "grounding_score": 0.8,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 0.65,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": 0.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 0.9,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.2,
+        "grounding_score": 0.8,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": 1.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 1.75,
+        "grounding_score": 1.0,
+        "consensus_score": 0.5
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": 2.0,
+        "grounding_score": 1.0,
+        "consensus_score": 1.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_e",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_d",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_b",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_c",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    },
+    {
+        "prompt": "prompt_a",
+        "reward": -0.75,
+        "grounding_score": 0.5,
+        "consensus_score": 0.0
+    }
+]
