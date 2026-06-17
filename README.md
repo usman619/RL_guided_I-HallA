@@ -1,387 +1,104 @@
-<h2 align="center">
-    Evaluating Image Hallucination in Text-to-Image Generation with Question-Answering
-</h2>
-<h5 align="center">
-    Youngsun Lim<sup> *</sup>, Hojun Choi<sup> *</sup>, Hyunjung Shim<br>
-    (* indicates equal contributions)<br>
-    Graduate School of Artificial Intelligence, KAIST, Republic of Korea<br>
-    <code>{youngsun_ai, hchoi256, kateshim}@kaist.ac.kr</code><br>
-    This is the official implementation of I-HallA v1.0.<br>
-    <!-- <a href="https://arxiv.org/pdf/2203.11876.pdf">arXiv</a> |
-    <a href="https://www.mmlab-ntu.com/project/ovdetr/index.html">Project Page</a> |
-    <a href="https://github.com/yuhangzang/OV-DETR">Code</a> -->
-</h5>
+# Reinforcement-Guided Grounded Multi-VQA (RG-MVQA) Evaluation 
 
-<h4 align="center">
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Framework: PyTorch](https://img.shields.io/badge/Framework-PyTorch-orange.svg)](https://pytorch.org/)
 
-[![arXiv](https://img.shields.io/badge/arXiv-2406.11384-b31b1b.svg)](https://arxiv.org/abs/2409.12784)
-[![AAAI](https://img.shields.io/badge/AAAI-2025-ffde21.svg)](https://openreview.net/forum?id=RPsdiVnG9C)
+This repository contains the official implementation for the paper: **Reinforcement-Guided Grounded Multi-VQA Evaluation for Hallucination Detection in Text-to-Image Models**.
 
+Text-to-image (TTI) models generate visually stunning outputs but frequently suffer from hallucinations—producing visually plausible images that are unfaithful to real-world facts.This project introduces the **RG-MVQA** framework, which enhances the static I-HallA benchmark by conceptualizing prompt selection as a multi-armed bandit problem. By utilizing an $\epsilon$-greedy reinforcement learning (RL) policy, the framework dynamically selects the most informative evaluation prompts based on reward history to expose hallucination patterns across different image categories[history and science].
 
-<div align="center">
-    <!-- <img src="assets/part_clipseg_teaser.png" alt="drawing" height="200em"/> -->
-    <img src="assets/teaser.png" alt="drawing" width="100%"/>
-    <!-- <img src="assets/part_clipseg_teaser.png" alt="drawing" /> -->
-</div>
-
-
-
-<!-- This is the official implementation of I-HallA-v1.0. -->
-
-</h4>
+**Base Paper:** I-HallA: Evaluating Image Hallucination in Text-to-Image Generation with Question-Answering (https://arxiv.org/abs/2409.12784)
 
 ---
 
-<!-- ## Evaluating Image Hallucination in Text-to-Image Generation with Question-Answering -->
+## Key Features
 
-<br/>
-
-### I-HallA-v1.0
-Despite the huge success of text-to-image (TTI) generation models, existing studies seldom consider whether generated images accurately represent factual information. In this paper, we define the problem of image hallucination as the generated images fail to accurately depict factual information. To address this, we introduce I-HallA (Image Hallucination evaluation with Question Answering), an automatic evaluation metric that measures the factuality of generated images through visual question answering (VQA), and I-HallA v1.0, a curated benchmark dataset. We develop a three-stage pipeline that generates curated question-answer pairs using multiple GPT-4 Omni-based agents with human judgments. Our evaluation protocols measure image hallucination by testing if images from existing text-to-image models can correctly answer these questions. The I-HallA v1.0 dataset comprises 1.2K diverse image-text pairs across 9 categories with varying levels of difficulty and 1,000 questions covering 9 compositions. We evaluate 5 different text-to-image models using I-HallA and demonstrate that these state-of-the-art models often fail to accurately convey factual information. Additionally, we establish the validity of our evaluation method through human evaluation, yielding a Spearman's correlation of 0.95. We believe our benchmark dataset and metric can serve as a foundation for developing factually accurate text-to-image generation models.
-
-<div align="center">
-    <!-- <img src="assets/part_clipseg_overall_architecture.png" alt="drawing" height="200em"/> -->
-    <img src="assets/architecture.png" alt="drawing" width="100%"/>
-    <img src="assets/exp.png" alt="drawing" width="100%"/>
-    <img src="assets/human_eval.png" alt="drawing" width="65%"/>
-</div>
-
-<br/>
-
-### Updates
-
-- [✅] [2025.01.18] 🎁 Our paper has been selected for **oral presentation** [AAAI 2025](https://openreview.net/group?id=AAAI.org/2025/Conference#tab-accept)!
-- [✅] [2024.12.16] 👨‍💻 The official codes have been released!
-- [✅] [2024.12.10] 🎉 Our paper has been accepted to [AAAI 2025](https://openreview.net/group?id=AAAI.org/2025/Conference#tab-accept)!
-- [✅] [2024.09.19] 📄 Our paper is now available! You can find the paper [here](https://arxiv.org/abs/2409.12784).
-
-
-
-<br/>
-
-
-### Quick Links
-- [Installation](#Installation)
-- [Data Preparation](#data-preparation)
-- [Quick Start](#quick-start)
-- [I-HallA v1.0 Benchmark](#tifa-v10-benchmark)
-- [VQA modules](#vqa-modules)
+* **Dynamic RL-Driven Evaluation:** Replaces static evaluation with an $\epsilon$-greedy policy that learns optimal prompt strategies on the fly.
+* **Multi-Prompt Library:** Investigates factual grounding through 5 distinct semantic lenses:
+    * `prompt_a` (Direct Object Identification): Noun-level grounding and entity verification.
+    * `prompt_b` (Attribute Verification): Checks shape, color, size, material, and style.
+    * `prompt_c` (Relational & Compositional): Analyzes part-whole structures and spatial relationships.
+    * `prompt_d` (Numerical Accuracy): Validates counts, measurements, and dates.
+    * `prompt_e` (Domain-Specific Knowledge): Probes deep contextual facts (e.g., physical laws).
+* **Multi-VQA Consensus:** Utilizes GPT-4 Omni (GPT-4o) as an advanced VQA judge to calculate semantic equivalence and assign graded rewards ($r \in \{0, 1, 2\}$).
 
 ---
 
-## Installation
+## Methodology
 
-Clone and build the repo:
-```bash
-git clone https://github.com/hchoi256/I-HallA-v1.0.git
-cd I-HallA-v1.0
-pip install -r requirements.txt
-```
+![Methodology Diagram](assets/RL_methodology.png)
 
----
+The prompt selection is modeled as a non-stationary multi-armed bandit problem. The action space consists of the five prompt templates ($A = \{prompt\_a, \dots, prompt\_e\}$). 
 
-## Data Preparation (We have included links to each of our benchmark datasets.)
-- Prepare the **image data** for the I-HallA v1.0 benchmark from [models/](https://drive.google.com/drive/folders/1Me--5W0iyAHarLztLznpgyACKXSyyHIC?usp=sharing). 
-- Obtain the **caption data** for the I-HallA v1.0 benchmark from [captions.xlsx](https://docs.google.com/spreadsheets/d/1QdIse3GloFp7HkwoFmK_L3zHZkODoE11N1jIt6O_NAc/edit?usp=sharing).
-- Obtain the **QA sets** for the history domain on the I-HallA v1.0 benchmark from [LV_reasoning_history.xlsx](https://docs.google.com/spreadsheets/d/146LXyXh8ivRz_psXU1mY3iMUgMZIh1hadOhnkiM_jUE/edit?usp=sharing)
-- Obtain the **QA sets** for the science domain on the I-HallA v1.0 benchmark from [LV_reasoning_science.xlsx](https://docs.google.com/spreadsheets/d/1H7DSbVBOzzKMsUoI_u-64bSZiR510Ags/edit?usp=sharing&ouid=101767653636716697046&rtpof=true&sd=true)
-- Obtain the **reasoning data** for the history domain on the I-HallA v1.0 benchmark from [GPT4o_QA_history_mod_cois.xlsx](https://docs.google.com/spreadsheets/d/1HS52GVFosc9NaSgINgupSPo4OkaOQiRr/edit?usp=sharing&ouid=101767653636716697046&rtpof=true&sd=true)
-- Obtain the **reasoning data** for the science domain on I-HallA v1.0 benchmark from [GPT4o_QA_science_mod_cois.xlsx](https://docs.google.com/spreadsheets/d/1Zz_13Fqe7jAadUCcFAg5dtPMm9xxgd99/edit?usp=sharing&ouid=101767653636716697046&rtpof=true&sd=true)
+With an exploration rate of $\epsilon=0.10$, the agent updates its value estimates using the incremental sample mean:
 
-Then, put them under `data/`
-The data structure looks like:
+$$Q(a) \leftarrow Q(a) + \frac{1}{N(a)}(r - Q(a))$$
 
-```text
-data/
-├── LV_reasoning_history.xlsx
-├── LV_reasoning_science.xlsx
-├── GPT4o_QA_science_mod_cois.xlsx
-├── GPT4o_QA_history_mod_cois.xlsx
-├── captions.xlsx
-├── models
-│   ├── dalle-3
-│   │   ├── history
-│   │   │   ├── normal
-│   │   │   ├── weird
-│   │   ├── science
-│   │   │   ├── normal
-│   │   │   ├── weird
-│   ├── sd-v1-4
-│   │   ├── history
-│   │   │   ├── weird
-│   │   ├── science
-│   │   │   ├── weird
-│   ├── sd-v1-5
-│   │   ├── history
-│   │   │   ├── weird
-│   │   ├── science
-│   │   │   ├── weird
-│   ├── sd-v2-0
-│   │   ├── history
-│   │   │   ├── weird
-│   │   ├── science
-│   │   │   ├── weird
-│   ├── sd-xl
-│   │   ├── history
-│   │   │   ├── weird
-│   │   ├── science
-│   │   │   ├── weird
-```
+Where $N(a)$ is the selection count for a specific prompt. The final factuality score represents the proportion of correct VQA answers, normalized by the maximum possible reward.
 
 ---
 
-## Quick Start
-The following is a quick start guide for evaluating the Image Hallucination scores of five different TTI generation models.
-Our method requires the GPT-4o API for evaluation.
+## Main Results
 
-### Steps:
+Our evaluation spanned major TTI models, including DALL-E 3, SD v1.4, SD v1.5, SD v2.0, and SDXL, tested across History and Science categories under 'Normal' and 'Weird' (compositionally complex) conditions.
 
-1. **Enter your API_KEY in `run.py`:**
+### Factuality Scores (DALL-E 3)
+Factuality degrades significantly when models are presented with unusual compositional constraints.
 
-    ```python
-    YOUR_API_KEY = "[YOUR_API_KEY]"
-    ```
+| Category | Condition | Final Score | Best Prompt |
+| :--- | :--- | :--- | :--- |
+| History | Normal | **0.888** | `prompt_a` |
+| Science | Normal | 0.878 | `prompt_c` |
+| History | Weird | 0.720 | `prompt_c` |
+| Science | Weird | 0.786 | `prompt_c` |
 
-2. **Specify the type of TTI generation model to evaluate in `EvaluationAgent.py`:**
+*Data extracted from RG-MVQA Evaluation*
 
-    ```python
-    payload = {
-        "model": "[YOUR_MODEL]",
-        "messages": [
-        {
-            "role": "user",
-            "content": [
-            {
-                "type": "text",
-                "text": ""
-            },
-            ]
-        }
-        ],
-    }
-    ```
+### Stable Diffusion Plateau
+Evaluated under the History-Weird condition, the Stable Diffusion family exhibited a performance plateau (~65%), indicating a persistent factuality gap compared to DALL-E 3's RLHF-aligned architecture[cite: 22, 215, 224]. 
 
-    ```python
-    self.model_version = "YOUR_TTI_MODEL"  # Options: "dalle-3", "sd-v1-4", "sd-v1-5", "sd-v2-0", "sd-xl"
-    self.image_type = "weird"
-    ```
+| Model | Accuracy (%) | Valid Samples |
+| :--- | :--- | :--- |
+| SD v1.4 | 65.36 | 612 |
+| SD v1.5 | 65.36 | 534 |
+| SD v2.0 | 65.04 | 349 |
+| SDXL | 64.77 | 298 |
 
-    To evaluate factual images collected from textbooks, use the following settings:
+*Data extracted from SD Model Accuracy*
 
-    ```python
-    self.model_version = "dalle-3"
-    self.image_type = "normal"
-    ```
-
-3. **Choose a `<CATEGORY>` to evaluate in `run.py` and execute the following command:**
-
-    ```bash
-    python run.py --category <CATEGORY> --agent_name EvaluationAgent
-    ``` 
-
-### Evaluating on any TTI models
-In addition to the five TTI generation models we evaluated, our benchmark also supports the evaluation of other TTI models.  
-To do this, follow these steps:
-
-1. **Load the [captions.xlsx](https://docs.google.com/spreadsheets/d/1QdIse3GloFp7HkwoFmK_L3zHZkODoE11N1jIt6O_NAc/edit?usp=sharing)** file and input the prompts for each domain into your TTI model.  
-   Use the output to generate the data structure described [here](#data-preparation).
-
-2. **Follow the instructions in the [Quick Start](#quick-start)** guide and update the TTI model name to the appropriate one for your evaluation.
+**Key Finding:** `prompt_a` is highly effective for standard historical imagery, but `prompt_c` heavily dominates when abstract reasoning, science, or complex compositions are involved.
 
 ---
 
-## I-HallA v1.0 Benchmark
-Our method uses a **multi-agent design** to create a benchmark for **Image Hallucination evaluation**.  
-Set up and run the agents using the following command:
+## Installation & Setup
 
-```bash
-python run.py --category <CATEGORY> --agent_name <AGENT>
-```
-
----
-
-### 1. **Data Reasoning Extraction Stage**:
-
-- **`ImageAgent.py`**: The VLM determines whether an input image is "normal" or "weird" with reasoning.  
-    - **`ReasoningAgent.py`**: The VLM provides the reasoning behind its "normal" or "weird" determination for the input image.  
-- **`CategoryAgent.py`**: The VLM determines the **category** for the given captions.  
-- **`CoIAgent.py`**: The VLM identifies the **Composition of Interest** for the given captions.  
-
-The data extracted by these agents is aggregated and integrated into the following files:  
-
-- [LV_reasoning_history.xlsx](https://docs.google.com/spreadsheets/d/146LXyXh8ivRz_psXU1mY3iMUgMZIh1hadOhnkiM_jUE/edit?usp=sharing)  
-- [LV_reasoning_science.xlsx](https://docs.google.com/spreadsheets/d/1H7DSbVBOzzKMsUoI_u-64bSZiR510Ags/edit?usp=sharing&ouid=101767653636716697046&rtpof=true&sd=true)  
-
-### 2. **QA Sets Generation Stage**:
-
-- **`QAAgent.py`**: Generates the Question-Answer (QA) sets.
-
-### 3. **Evaluation Stage**:
-
-- **`EvaluationAgent.py`**: Performs the evaluation process.
-
----
-
-## VQA Modules
-We provide an easy interface to perform **VQA (Visual Question Answering)** inference.  
-The supported image-to-text models include:  
-- `blip2-opt-2.7b`  
-- `instructblip-vicuna-7b`  
-- `llava-v1.6-34b-hf`  
-
-You can also **customize your own VQA models** by creating a file in the `vlms/<YOUR_MODEL>.py` directory.
-
-### Steps to Perform Inference:
-
-1. Follow the **[Quick Start](#quick-start)** guide for **data preparation** and proper directory settings in the Python files.  
-2. Run the following command to execute inference:
-
+1. **Clone the repository:**
    ```bash
-   python vlms/<VQA_MODEL>.py
+   git clone [https://github.com/usman619/RL_guided_I-HallA.git](https://github.com/usman619/RL_guided_I-HallA.git)
+   cd RL_guided_I-HallA
    ```
-
-Replace `<VQA_MODEL>` with the name of your desired VQA model, such as `blip2`, `instructblip`, and `llava2`.
-
+2. **Install dependencies:**
+This project relies on Python 3.10 and requires the Hugging Face diffusers library for local Stable Diffusion generation.
+    ```bash
+        pip install -r requirements.txt
+    ```
+3. **Environment Variables:**
+Set up your .env file with the required API keys for generation and VQA judging:
+    ```bash
+        OPENAI_API_KEY=your_openai_api_key_here
+        OPENROUTER_API_KEY=your_openrouter_api_key_here
+    ```
 ---
-
-## RL-Enhanced I-HallA Framework (NEW!)
-
-### Novelty 1: Multi-VQA Consensus Evaluation
-Instead of a single VQA model, evaluate with multiple VLMs:
-- **Qwen-VL**, **GPT-4o-mini**, **LLaVA** all answer independently
-- Compute **majority vote**, **agreement score**, **consensus score**
-- More robust evaluation through ensemble voting
-
-### Novelty 2: Image-Grounded Reasoning Verification  
-Force evaluator to generate structured responses:
-```
-Description: [visual description]
-Reasoning: [reasoning based on evidence]
-Answer: [A/B/C/D/E]
-```
-Verify grounding through:
-- Missing visual descriptions
-- Weak visual evidence
-- Hallucination keywords detection
-- Consistency checks
-
-### Novelty 3: RL-Based Prompt Optimization
-Implement **ε-Greedy Contextual Bandit** that learns best prompt strategies:
-
-**Available Prompts:**
-- `prompt_a`: "Answer the question based on the image."
-- `prompt_b`: "Describe the image before answering."
-- `prompt_c`: "Use ONLY visual evidence. Do not use external knowledge."
-- `prompt_d`: "Provide step-by-step reasoning before answering."
-- `prompt_e`: "Examine image, describe details, explain reasoning, then answer."
-
-**Learning Algorithm:**
-- 90% exploitation: use best-performing prompt
-- 10% exploration: try random prompt
-- Maintains reward statistics per prompt and context
-
-### Quick Start with RL
-
-#### 1. Set OpenRouter API Key
-```bash
-export OPENROUTER_API_KEY=sk-or-...
-```
-
-Or create `.env` file:
-```
-OPENROUTER_API_KEY=sk-or-...
-```
-
-#### 2. Basic RL Evaluation:
-```bash
-python run.py --category history --agent_name EvaluationAgent --use_rl
-```
-
-#### 3. Advanced Configuration:
+### Usage
+To run the RL-guided evaluation pipeline on a specific dataset and model, execute the main script. The framework will automatically handle the $\epsilon$-greedy prompt exploration, reward calculation, and history logging.
 ```bash
 python run.py \
-  --category history \
+  --category ["history","science"] \
   --agent_name EvaluationAgent \
   --use_rl \
-  --epsilon 0.15 \
-  --models "openai/gpt-4o-mini,qwen/qwen-2.5-vl"
+  --model_version ["dalle-3", "sd-v1-4", "sd-v1-5", "sd-v2-0", "sd-xl"] \
+  --image_type ["normal", "weird"]
 ```
+The RL policy state is maintained in-memory and serialized for post-hoc analysis upon completion.  
 
-### Using Different VLM Models
-
-The framework now uses **OpenRouter** for unified VLM access. See [OPENROUTER_GUIDE.md](OPENROUTER_GUIDE.md) for:
-- Available models (GPT-4o, Qwen, LLaMA, Claude, etc.)
-- Cost optimization
-- Model selection guide
-- API configuration
-
-### Reward Function
-```
-reward = accuracy_reward + grounding_reward + consensus_reward 
-         - hallucination_penalty - uncertainty_penalty
-
-where:
-- accuracy_reward: +1.0 if correct
-- grounding_reward: +0.5 × grounding_score
-- consensus_reward: +0.5 × consensus_score  
-- hallucination_penalty: -1.0 if ungrounded
-- uncertainty_penalty: -0.5 for uncertainty keywords
-```
-
-### Output Files
-- **Results Excel**: `score_{category}_{model_version}_{image_type}-rl-enhanced.xlsx`
-- **Reward History**: `memory/reward_history.json`
-- **Policy Statistics**: `memory/prompt_statistics.json`
-
-### Running Examples
-```bash
-# Example 1: Show pipeline overview
-python examples.py --mode pipeline
-
-# Example 2: Interact with PromptPolicy
-python examples.py --mode policy
-
-# Example 3: Compute rewards
-python examples.py --mode reward
-
-# Example 4: Analyze results
-python examples.py --mode analyze
-```
-
-### Framework Files
-- `agents/EvaluationAgent.py` - Enhanced evaluation with RL pipeline
-- `agents/PromptPolicy.py` - RL agent (prompt selector with ε-greedy)
-- `agents/RewardManager.py` - Reward computation and grounding verification
-- `memory/` - Persistent storage for rewards and statistics
-- `RL_FRAMEWORK_GUIDE.md` - Comprehensive documentation
-- `examples.py` - Usage examples and demonstrations
-
-### For More Details
-See [RL_FRAMEWORK_GUIDE.md](RL_FRAMEWORK_GUIDE.md) for:
-- Detailed architecture explanation
-- Grounding verification algorithms
-- Multi-VQA consensus methodology
-- RL algorithm details and formulations
-- Advanced configuration options
-- Performance metrics and analysis
-
----
-
-## Citation
-If you find our work helpful, please cite us:
-
-```bibtex
-@article{ihalla,
-  author       = {Youngsun Lim and
-                  Hojun Choi and
-                  Hyunjung Shim},
-  title        = {Evaluating Image Hallucination in Text-to-Image Generation with Question-Answering},
-  conference   = {AAAI},
-  year         = {2025},
-}
-```
-
-
-### Acknowledgement
-
-We would like to sincerely thank their contributors, including [GPT-4o](https://openai.com/index/hello-gpt-4o/), for their invaluable contributions.
